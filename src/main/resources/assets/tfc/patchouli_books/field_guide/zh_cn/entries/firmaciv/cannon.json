@@ -1,0 +1,29 @@
+
+{
+  "name": "加农炮",
+  "category": "tfc:firmaciv",
+  "icon": "alekiships:cannon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "大炮！谁不想要门大炮呢？这些海战中的强劲武器可以被安装在大型船只上，也可以放置在陆地上，并且是摧毁你敌人船只的最好方式，其对于船只造成的伤害远高于其他任何方式。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "firmaciv:textures/gui/book/cannon_isometric.png"
+      ]
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmaciv:crafting/cannon",
+      "text": "使用双层锻铁板锻造加农炮管，然后在工作台上完成组装."
+    },
+    {
+      "type": "text",
+      "text": "你同时还需要炮弹——使用锻铁双锭锻造而来——以及火药、未精制的纸张和打火石来发射大炮。UI会指示大炮的状态。你可以按下 $(item)$(k:key.use)$() 使炮管朝上旋转或者下蹲时按下 $(item)$(k:key.use)$() 使炮管向下旋转。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5
+}
