@@ -65,12 +65,12 @@
           ]
         ],
         "mapping": {
-          "1": "firmaciv:wood/watercraft_frame_angled/hickory[facing=west,shape=inner_right,frame_processed=3]",
-          "2": "firmaciv:wood/watercraft_frame_angled/hickory[facing=west,shape=inner_left,frame_processed=3]",
-          "0": "firmaciv:wood/watercraft_frame_angled/hickory[facing=north,shape=straight,frame_processed=3]",
-          "4": "firmaciv:wood/watercraft_frame_angled/hickory[facing=south,shape=straight,frame_processed=3]",
-          "5": "firmaciv:wood/watercraft_frame_angled/hickory[facing=east,shape=inner_left,frame_processed=3]",
-          "6": "firmaciv:wood/watercraft_frame_angled/hickory[facing=east,shape=inner_right,frame_processed=3]"
+          "1": "firmaciv:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=3]",
+          "2": "firmaciv:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=3]",
+          "0": "firmaciv:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=3]",
+          "4": "firmaciv:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=3]",
+          "5": "firmaciv:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=3]",
+          "6": "firmaciv:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=3]"
         }
       },
       "name": "搭建划艇的脚手架",
@@ -93,12 +93,12 @@
           ]
         ],
         "mapping": {
-          "1": "firmaciv:wood/watercraft_frame_angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
-          "2": "firmaciv:wood/watercraft_frame_angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
-          "0": "firmaciv:wood/watercraft_frame_angled/hickory[facing=north,shape=straight,frame_processed=7]",
-          "4": "firmaciv:wood/watercraft_frame_angled/hickory[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmaciv:wood/watercraft_frame_angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
-          "6": "firmaciv:wood/watercraft_frame_angled/hickory[facing=east,shape=inner_right,frame_processed=7]"
+          "1": "firmaciv:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmaciv:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
+          "0": "firmaciv:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmaciv:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmaciv:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
+          "6": "firmaciv:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]"
         }
       },
       "name": "搭建划艇的脚手架",
@@ -121,23 +121,23 @@
           ]
         ],
         "mapping": {
-          "1": "firmaciv:wood/watercraft_frame_angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
-          "2": "firmaciv:wood/watercraft_frame_angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
-          "0": "firmaciv:wood/watercraft_frame_angled/hickory[facing=north,shape=straight,frame_processed=7]",
-          "4": "firmaciv:wood/watercraft_frame_angled/hickory[facing=south,shape=straight,frame_processed=7]",
-          "5": "firmaciv:wood/watercraft_frame_angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
-          "6": "firmaciv:wood/watercraft_frame_angled/hickory[facing=east,shape=inner_right,frame_processed=7]",
-          "L": "firmaciv:oarlock[facing=north]",
-          "R": "firmaciv:oarlock[facing=south]"
+          "1": "firmaciv:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_right,frame_processed=7]",
+          "2": "firmaciv:wood/watercraft_frame/angled/hickory[facing=west,shape=inner_left,frame_processed=7]",
+          "0": "firmaciv:wood/watercraft_frame/angled/hickory[facing=north,shape=straight,frame_processed=7]",
+          "4": "firmaciv:wood/watercraft_frame/angled/hickory[facing=south,shape=straight,frame_processed=7]",
+          "5": "firmaciv:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_left,frame_processed=7]",
+          "6": "firmaciv:wood/watercraft_frame/angled/hickory[facing=east,shape=inner_right,frame_processed=7]",
+          "L": "alekiships:oarlock[facing=north]",
+          "R": "alekiships:oarlock[facing=south]"
         }
       },
       "name": "搭建划艇的脚手架",
-      "text": "最后，在划艇的正中央放入桨架。",
+      "text": "最后，在划艇的正中央放入桨架。桨架是由锻铁双锭锻造而成的",
       "enable_visualize": true
     },
     {
       "type": "patchouli:crafting",
-      "recipe2": "firmaciv:crafting/oar",
+      "recipe2": "alekiships:crafting/oar",
       "text": "现在，用$(item)$(k:key.use)$()把桨安装到划艇上，划艇就可以下水啦！"
     },
     {
@@ -152,3 +152,4 @@
   "read_by_default": true,
   "sortnum": 3
 }
+
